@@ -1,0 +1,5 @@
+br\com\kasp\dao\ConnectionFactory.class
+br\com\kasp\domain\Cliente.class
+br\com\kasp\Main.class
+br\com\kasp\dao\ClienteDAO.class
+br\com\kasp\dao\IClienteDAO.class
